@@ -21,6 +21,7 @@ At the bottom of the window is a box called 'Sources'. Click on the + (or right 
 - select [Game Capture](https://obsproject.com/wiki/Sources-Guide#game-capture) (Windows only) if you're capturing a game
 - select [Window Capture](https://obsproject.com/wiki/Sources-Guide#window-capture) for non-game applications
 - or select [Video Capture Device](https://obsproject.com/wiki/Sources-Guide#video-capture-device) for a webcam or capture card
+For a quick video rundown on adding capture sources, click [here](https://youtu.be/i8MF44_FVQA)
 
 Sources and scenes are the bread and butter of OBS Studio, and can be super powerful. [Click here to read more about them](https://obsproject.com/wiki/OBS-Studio-Overview#scenes-and-sources). 
 
